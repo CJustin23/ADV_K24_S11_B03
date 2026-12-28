@@ -1,0 +1,22 @@
+
+> test
+> node --test
+
+✔ T1: nội dung chỉ có dấu cách thì bị từ chối (377.1008ms)
+✔ T2: nội dung bình thường vẫn được nhận (21.4251ms)
+✔ đặt được một lịch hợp lệ (428.517ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (10.5118ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (23.0453ms)
+✔ hai lịch liền kề đều được nhận (19.5621ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (22.4237ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (20.1191ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (31.1598ms)
+✔ hủy lịch không tồn tại trả 404 (3.4343ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 863.084
